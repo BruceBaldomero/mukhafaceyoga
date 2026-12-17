@@ -78,6 +78,10 @@
     "areaServed": ["Surbiton", "Kingston upon Thames", "Surrey", "London"]
   }
   </script>
+  <!-- New treatment menu starts 1 February 2027 (add ?menu=new to preview it early) -->
+  <script>
+    if (new Date() >= new Date(2027, 1, 1) || /[?&]menu=new\b/.test(location.search)) document.documentElement.classList.add('menu-new');
+  </script>
   <!-- Google tag (gtag.js) — loads only after cookie consent -->
   <script>
     if (localStorage.getItem('mukha_cookie_consent') === 'accepted') {
@@ -212,6 +216,18 @@
         <h2 class="section-title" data-i18n="services.title">Treatments designed<br /><em>to restore &amp; release</em></h2>
         <p class="section-intro" data-i18n="services.intro">Each treatment is rooted in intentional touch, nervous system care and natural restoration.</p>
       </div>
+
+      <!-- Until 1 Feb: a note that the menu is changing, and a way to see the new one -->
+      <div class="menu-notice" data-menu="now">
+        <p class="menu-notice-text" data-i18n="menu.notice">A new treatment menu begins on 1 February.</p>
+        <div class="menu-switch" role="group" aria-label="Treatment menu" hidden>
+          <button type="button" class="menu-switch-btn" data-view="now" aria-pressed="true" data-i18n="menu.now">Current menu</button>
+          <button type="button" class="menu-switch-btn" data-view="new" aria-pressed="false" data-i18n="menu.new">From 1 February</button>
+        </div>
+      </div>
+
+      <!-- CURRENT MENU (until 31 January) -->
+      <div class="menu-block" data-svc="now">
 
       <!-- Combinations -->
       <div class="services-category">
@@ -363,6 +379,123 @@
         </div>
       </div>
 
+      </div>
+      <!-- /CURRENT MENU -->
+
+      <!-- NEW MENU (from 1 February) -->
+      <div class="menu-block" data-svc="new">
+      <p class="menu-dateline" data-menu="now" data-i18n="menu.dateline">These treatments and prices apply to appointments from 1 February.</p>
+
+      <!-- Treatments -->
+      <div class="services-category">
+        <p class="services-category-label" data-i18n="services.signature">Treatments</p>
+        <div class="services-grid services-grid--base">
+
+          <div class="service-card service-card--featured">
+            <div class="service-badge-pkg" data-i18n="service.best">Best Seller</div>
+            <h3>Myofascial <span class="nowrap">&amp; Buccal</span></h3>
+            <p class="service-subtitle" data-i18n="service.combo2.sub">Myofascial therapy with Buccal massage</p>
+            <div class="service-price">1 hr 45 min &nbsp;·&nbsp; <span class="price-val">110</span></div>
+            <p class="service-lead" data-i18n="service.combo2.lead">Now 1 hr 45 min, with more time for deeper facial release, relaxation and a more complete treatment experience.</p>
+            <div class="service-more" hidden>
+              <p data-i18n="service.combo2.p1">Previously 90 minutes, this treatment has been extended by an additional 15 minutes to allow more time for deeper facial release, relaxation and a more complete treatment experience.</p>
+              <p data-i18n="service.combo2.p2">Complimentary skin-enhancing additions are included at no extra cost, tailored to your skin's needs on the day.</p>
+            </div>
+            <ul class="service-benefits">
+              <li data-i18n="service.extra.sebum">Sebum extraction, where appropriate</li>
+              <li data-i18n="service.extra.cryo">Cryotherapy to refresh and revitalise the skin</li>
+              <li data-i18n="service.extra.mask">Botanical face masks, chosen for your skin on the day</li>
+            </ul>
+            <div class="service-actions">
+              <button type="button" class="btn-details" data-i18n="service.details">View details</button>
+              <a href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" class="btn-service" data-i18n="service.book">Book Now →</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <h3>Myofascial <span class="nowrap">Facial Therapy</span></h3>
+            <p class="service-subtitle" data-i18n="service.myo.sub">Without Buccal massage</p>
+            <div class="service-price">1 hr 15 min &nbsp;·&nbsp; <span class="price-val">85</span></div>
+            <p class="service-lead" data-i18n="service.myo.lead">For those who prefer a treatment focused on external facial massage, myofascial release, lymphatic drainage and natural facial sculpting, without intraoral buccal work.</p>
+            <div class="service-more" hidden>
+              <p data-i18n="service.myo.lead">For those who prefer a treatment focused on external facial massage, myofascial release, lymphatic drainage and natural facial sculpting, without intraoral buccal work.</p>
+              <p class="service-note" data-i18n="service.myo.note">Includes cryotherapy as a skin-enhancing addition to refresh and revitalise the skin.</p>
+            </div>
+            <ul class="service-benefits">
+              <li data-i18n="service.moksha.b1">Natural lift &amp; reduced puffiness</li>
+              <li data-i18n="service.moksha.b2">Relieves facial, jaw &amp; neck tension</li>
+              <li data-i18n="service.moksha.b3">Improves circulation &amp; mobility</li>
+              <li data-i18n="service.moksha.b4">Supports lymphatic drainage</li>
+              <li data-i18n="service.moksha.b5">Encourages deep relaxation</li>
+            </ul>
+            <div class="service-actions">
+              <button type="button" class="btn-details" data-i18n="service.details">View details</button>
+              <a href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" class="btn-service" data-i18n="service.book">Book Now →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Regular care -->
+      <div class="services-category">
+        <p class="services-category-label" data-i18n="services.regular">Regular care</p>
+        <div class="services-grid services-grid--base">
+
+          <div class="service-card service-card--package">
+            <div class="service-type" data-i18n="service.member.type">Membership · Fortnightly or monthly</div>
+            <h3>MUKHA RITUAL <span class="nowrap">MEMBERSHIP</span></h3>
+            <div class="service-price service-price--package"><span data-i18n="service.member.per">Per visit</span> &nbsp;·&nbsp; <span class="price-val">95</span></div>
+            <p class="service-lead" data-i18n="service.member.lead">For clients who visit fortnightly or monthly and wish to make facial wellness a regular part of their routine.</p>
+            <div class="service-more" hidden>
+              <p data-i18n="service.member.lead">For clients who visit fortnightly or monthly and wish to make facial wellness a regular part of their routine.</p>
+              <p data-i18n="service.member.p1">This preferential rate is Mona's way of recognising and rewarding your continued commitment to your facial wellness. All skin-enhancing additions are at no extra cost and tailored to complement your treatment on the day.</p>
+              <p data-i18n="service.member.join">Two ways to join: sign up on Fresha, where payments recur monthly, or message Mona and she will set it up for you.</p>
+              <p class="sd-subhead" data-i18n="service.member.terms">Terms</p>
+              <ul class="terms-list">
+                <li data-i18n="service.member.t1">A minimum three-month commitment is required.</li>
+                <li data-i18n="service.member.t2">Book your next appointment before leaving the studio to secure your preferred date.</li>
+                <li data-i18n="service.member.t3">Membership may be cancelled with at least 30 days' written notice.</li>
+                <li data-i18n="service.member.t4">One agreed pause is allowed per 3-month period, with advance notice (e.g. holidays or illness).</li>
+              </ul>
+            </div>
+            <ul class="service-benefits">
+              <li data-i18n="service.member.b1">£15 saving per treatment</li>
+              <li data-i18n="service.member.b2">£180 saving over 12 monthly sessions</li>
+              <li data-i18n="service.member.b3">Skin-enhancing additions at no extra cost</li>
+            </ul>
+            <div class="service-actions">
+              <button type="button" class="btn-details" data-i18n="service.details">View details</button>
+              <a href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" class="btn-service" data-i18n="service.member.fresha">Join on Fresha →</a>
+              <a href="#contact" class="service-alt" data-i18n="service.member.message">Or message Mona to set it up</a>
+            </div>
+          </div>
+          <div class="service-card service-card--package">
+            <div class="service-type" data-i18n="service.reset.type">Package · 4 Sessions</div>
+            <h3>MUKHA RESET <span class="nowrap">PACKAGE</span></h3>
+            <div class="service-price service-price--package"><span data-i18n="service.reset2.len">4 sessions within 8 weeks</span> &nbsp;·&nbsp; <span class="price-val">360</span></div>
+            <p class="service-lead" data-i18n="service.reset2.lead">For those looking to commit to a more consistent facial wellness journey.</p>
+            <div class="service-more" hidden>
+              <p data-i18n="service.reset2.lead">For those looking to commit to a more consistent facial wellness journey.</p>
+              <p data-i18n="service.reset2.p1">This package offers four treatments at a reduced rate, helping you prioritise regular care while saving £80 compared to booking four individual sessions at £110.</p>
+              <p data-i18n="service.reset2.p2">Consistency is an important part of the journey, and these options are designed to make ongoing facial care more accessible.</p>
+            </div>
+            <ul class="service-benefits">
+              <li data-i18n="service.reset2.save">£80 saving on four sessions</li>
+              <li data-i18n="service.reset.b1">Personalised treatment during each session</li>
+              <li data-i18n="service.reset.b3">Aftercare guidance along with self-care tips</li>
+            </ul>
+            <div class="service-actions">
+              <button type="button" class="btn-details" data-i18n="service.details">View details</button>
+              <a href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" class="btn-service" data-i18n="service.book">Book Now →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      </div>
+      <!-- /NEW MENU -->
+
       <!-- Recovery Care -->
       <div class="services-category">
         <p class="services-category-label" data-i18n="services.recovery">Recovery Care</p>
@@ -393,6 +526,19 @@
 
       <p class="services-footnote" data-i18n="services.weekend">A 10% premium applies to weekend appointments.</p>
 
+      <!-- Community Lounge (Mona's Instagram channel) -->
+      <div class="lounge">
+        <p class="section-label" data-i18n="lounge.label">Community</p>
+        <h3 data-i18n="lounge.title">The Mukha Community Lounge</h3>
+        <p class="lounge-intro" data-i18n="lounge.intro">Follow @mukhabymona on Instagram and join the Mukha Community Lounge.</p>
+        <ul class="lounge-perks">
+          <li><strong data-i18n="lounge.p1.t">Early access</strong><span data-i18n="lounge.p1">Seasonal promotions and limited appointment slots before they're announced publicly.</span></li>
+          <li><strong data-i18n="lounge.p2.t">Model calls</strong><span data-i18n="lounge.p2">Invitations to discounts for model-calls.</span></li>
+          <li><strong data-i18n="lounge.p3.t">Refer a friend</strong><span data-i18n="lounge.p3">When someone you refer completes a treatment, you both receive £10 off your next visit.</span></li>
+        </ul>
+        <a class="btn-service" href="https://www.instagram.com/channel/e9kZZDBgMIF5PGvj/" target="_blank" rel="noopener" data-i18n="lounge.join">Join the Lounge →</a>
+      </div>
+
     </div>
   </section>
 
@@ -419,28 +565,52 @@
         </div>
       </div>
       <div class="finder-answer" aria-live="polite">
-        <div class="finder-result is-on" data-result="jaw">
+        <div class="finder-result is-on" data-result="jaw" data-menu="now">
           <p class="finder-name">MOKSHA + ANTAR</p>
           <p class="finder-why" data-i18n="finder.jaw.why">Myofascial release for the face, neck and jaw, then ANTAR works inside the cheeks, where grinding tension sits.</p>
           <p class="finder-meta">1 hr 30 min · <span class="price-val">90</span></p>
           <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
         </div>
-        <div class="finder-result" data-result="tension">
+        <div class="finder-result" data-result="tension" data-menu="now">
           <p class="finder-name">MOKSHA</p>
           <p class="finder-why" data-i18n="finder.tension.why">Gentle, targeted pressure across the face, neck, shoulders and jaw to release tension held within the fascia.</p>
           <p class="finder-meta">1 hr 10 min · <span class="price-val">75</span></p>
           <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
         </div>
-        <div class="finder-result" data-result="stress">
+        <div class="finder-result" data-result="stress" data-menu="now">
           <p class="finder-name">SAVASANA</p>
           <p class="finder-why" data-i18n="finder.stress.why">A lighter, slow-paced ritual for deep relaxation and stress relief, designed to encourage a nervous system reset.</p>
           <p class="finder-meta">1 hr 10 min · <span class="price-val">75</span></p>
           <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
         </div>
-        <div class="finder-result" data-result="puffy">
+        <div class="finder-result" data-result="puffy" data-menu="now">
           <p class="finder-name">MOKSHA</p>
           <p class="finder-why" data-i18n="finder.puffy.why">Supports lymphatic drainage and circulation, for a natural lift and less puffiness.</p>
           <p class="finder-meta">1 hr 10 min · <span class="price-val">75</span></p>
+          <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
+        </div>
+        <div class="finder-result is-on" data-result="jaw" data-menu="new">
+          <p class="finder-name">MYOFASCIAL &amp; BUCCAL</p>
+          <p class="finder-why" data-i18n="finder.jaw.why2">Myofascial release for the face, neck and jaw, then buccal massage works inside the cheeks, where grinding tension sits.</p>
+          <p class="finder-meta">1 hr 45 min · <span class="price-val">110</span></p>
+          <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
+        </div>
+        <div class="finder-result" data-result="tension" data-menu="new">
+          <p class="finder-name">MYOFASCIAL FACIAL THERAPY</p>
+          <p class="finder-why" data-i18n="finder.tension.why">Gentle, targeted pressure across the face, neck, shoulders and jaw to release tension held within the fascia.</p>
+          <p class="finder-meta">1 hr 15 min · <span class="price-val">85</span></p>
+          <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
+        </div>
+        <div class="finder-result" data-result="stress" data-menu="new">
+          <p class="finder-name">MYOFASCIAL &amp; BUCCAL</p>
+          <p class="finder-why" data-i18n="finder.stress.why2">The longer treatment, with more time for deeper release and relaxation.</p>
+          <p class="finder-meta">1 hr 45 min · <span class="price-val">110</span></p>
+          <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
+        </div>
+        <div class="finder-result" data-result="puffy" data-menu="new">
+          <p class="finder-name">MYOFASCIAL FACIAL THERAPY</p>
+          <p class="finder-why" data-i18n="finder.puffy.why">Supports lymphatic drainage and circulation, for a natural lift and less puffiness.</p>
+          <p class="finder-meta">1 hr 15 min · <span class="price-val">85</span></p>
           <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
         </div>
         <div class="finder-result" data-result="surgery">
@@ -878,9 +1048,12 @@
               <p data-i18n="steps.1.p">Pick your treatment, date and time on Fresha.</p>
             </div>
             <div class="step-card" aria-hidden="true">
-              <div class="sc-row sc-row--on"><span>MOKSHA + ANTAR</span><span>1 hr 30 · <span class="price-val">90</span></span></div>
-              <div class="sc-row"><span>MOKSHA</span><span>1 hr 10 · <span class="price-val">75</span></span></div>
-              <div class="sc-row"><span>SAVASANA</span><span>1 hr 10 · <span class="price-val">75</span></span></div>
+              <div class="sc-row sc-row--on" data-menu="now"><span>MOKSHA + ANTAR</span><span>1 hr 30 · <span class="price-val">90</span></span></div>
+              <div class="sc-row" data-menu="now"><span>MOKSHA</span><span>1 hr 10 · <span class="price-val">75</span></span></div>
+              <div class="sc-row" data-menu="now"><span>SAVASANA</span><span>1 hr 10 · <span class="price-val">75</span></span></div>
+              <div class="sc-row sc-row--on" data-menu="new"><span>MYOFASCIAL &amp; BUCCAL</span><span>1 hr 45 · <span class="price-val">110</span></span></div>
+              <div class="sc-row" data-menu="new"><span>MYOFASCIAL</span><span>1 hr 15 · <span class="price-val">85</span></span></div>
+              <div class="sc-row" data-menu="new"><span>RITUAL MEMBERSHIP</span><span><span class="price-val">95</span></span></div>
               <div class="sc-chips"><span>Thu</span><span class="on">2:00 pm</span><span>4:30 pm</span></div>
             </div>
           </li>
@@ -987,20 +1160,28 @@
             <label for="service" data-i18n="form.interest">Interested in</label>
             <select id="service" name="service">
               <option value="" data-i18n="form.select">Select a service…</option>
-              <optgroup label="Combinations">
+              <optgroup label="Combinations" data-menu="now">
                 <option>Moksha + Antar — Myofascial release with Buccal therapy (1 hr 30 min · 90)</option>
                 <option>Savasana + Antar — Relaxation, lifting with Buccal massage (1 hr 30 min · 90)</option>
               </optgroup>
-              <optgroup label="Base treatments">
+              <optgroup label="Base treatments" data-menu="now">
                 <option>MOKSHA — Myofascial release massage (1 hr 10 min · 75)</option>
                 <option>SAVASANA — Deep relaxation and lifting massage (1 hr 10 min · 75)</option>
               </optgroup>
-              <optgroup label="Add-on or standalone">
+              <optgroup label="Add-on or standalone" data-menu="now">
                 <option>ANTAR — Buccal Release (30 min · 40)</option>
               </optgroup>
-              <optgroup label="Packages">
+              <optgroup label="Packages" data-menu="now">
                 <option>MOKSHA RESET PACKAGE (4 x 1 hr 10 min · 290)</option>
                 <option>MOKSHA RESET PACKAGE with Buccal massage (4 x 1 hr 30 min · 350)</option>
+              </optgroup>
+              <optgroup label="Treatments" data-menu="new">
+                <option>Myofascial &amp; Buccal — Combo (1 hr 45 min · 110)</option>
+                <option>Myofascial Facial Therapy — without Buccal (1 hr 15 min · 85)</option>
+              </optgroup>
+              <optgroup label="Regular care" data-menu="new">
+                <option>Mukha Ritual Membership — fortnightly or monthly (95 per visit)</option>
+                <option>Mukha Reset Package — 4 sessions within 8 weeks (360)</option>
               </optgroup>
               <optgroup label="Recovery Care">
                 <option>POST-OP RECOVERY — 4 Session Home Visit Package (4 x 70 min)</option>

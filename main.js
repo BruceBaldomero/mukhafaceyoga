@@ -104,6 +104,31 @@ if (!reduceMotion) {
   });
 }
 
+// New treatment menu from 1 February 2027 (html.menu-new is set in <head>).
+// Until then the services section has a switch to preview the new menu.
+(function () {
+  const isNew = document.documentElement.classList.contains('menu-new');
+  // drop the form options that don't apply (iOS ignores display:none on options)
+  document.querySelectorAll(`#service [data-menu="${isNew ? 'now' : 'new'}"]`).forEach(n => n.remove());
+  const services = document.getElementById('services');
+  const sw = services && services.querySelector('.menu-switch');
+  if (!sw || isNew) return;
+  sw.hidden = false;
+  const btns = [...sw.querySelectorAll('.menu-switch-btn')];
+  btns.forEach(btn => btn.addEventListener('click', () => {
+    const showNew = btn.dataset.view === 'new';
+    services.classList.toggle('show-new', showNew);
+    btns.forEach(b => b.setAttribute('aria-pressed', b === btn));
+  }));
+})();
+
+// "Or message Mona" on the membership card picks it in the contact form
+document.querySelectorAll('.service-alt[href="#contact"]').forEach(a => a.addEventListener('click', () => {
+  const sel = document.getElementById('service');
+  const opt = sel && [...sel.options].find(o => /Membership/.test(o.text));
+  if (opt) sel.value = opt.value || opt.text;
+}));
+
 // Service details: one panel, filled from the card that opened it.
 // Closes with the X, Esc, a tap outside, or the phone's back gesture.
 (function () {

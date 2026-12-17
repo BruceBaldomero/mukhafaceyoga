@@ -93,6 +93,18 @@ Post-Op Recovery (enquire by email) and the 10% weekend premium (also on Fresha'
 Opening hours were also copied from Fresha. Instagram links now point to @mukhabymona.
 Fresha booking menu: https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob/booking?pId=2886400
 
+## New menu from 1 February 2027 (built 17 Dec 2026)
+Mona emailed clients "A new chapter": from 1 Feb the menu is Myofascial & Buccal (1 hr 45, £110, Best Seller),
+Myofascial Facial Therapy without Buccal (1 hr 15, £85), Mukha Ritual Membership (£95 per visit, fortnightly/monthly,
+join on Fresha or by messaging her) and Mukha Reset Package (4 sessions in 8 weeks, £360). Savasana and standalone
+Buccal are gone. Post-Op Recovery and the weekend premium stay for now. Name stays "Mukha Face Yoga".
+- Both menus are in index.html. `data-svc="now|new"` (services) and `data-menu="now|new"` (finder, booking steps,
+  form options, notice) switch automatically: a script in <head> adds `html.menu-new` from 1 Feb 2027 (visitor's clock).
+  `?menu=new` previews it. Before then a notice + switch at the top of Services shows the new menu.
+- After 1 Feb: delete the "now" blocks, the notice, the head script and the `menu-*` CSS, and old i18n keys.
+- Community Lounge (Instagram channel) card sits under Services for both menus.
+- Membership terms on the site are from her email; she is sending final T&Cs to replace them.
+
 ## Still open with Mona
 1. Fresha's combo note "Buccal is £20 as an add-on if selected as a combo" (copied to the site as on Fresha):
    Moksha or Savasana £75 + £20 = £95, but the combo is £90.
