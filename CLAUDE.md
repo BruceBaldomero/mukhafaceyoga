@@ -118,6 +118,19 @@ behind the hero text keeps it readable. Phones show `images/hero-still.webp`, re
 Performance (17 Dec 2026): Lighthouse mobile 96 / desktop 100, a11y/BP/SEO 100; phones run no hero animation.
 Don't add more full-screen animated layers to the hero: each one costs every frame on desktop.
 
+## Professional photos (17 Dec 2026)
+From Mona's December 2026 shoot, saved as webp in `images/studio/` (600/800/1000 wide; raw files are not in the repo).
+- About: `mona-portrait` (photo 7, Mona's pick).
+- Every treatment card opens with a photo (`.service-photo`, 3:2, cropped from 5:4 files); the details panel copies it.
+  New menu (Mona's picks): Myofascial & Buccal = `treatment-buccal`, Myofascial = `treatment-myofascial`,
+  Membership = `membership-welcome`, Reset = `reset-session`. Current menu (ends 31 Jan) also uses two older photos
+  (`savasana-neck` from edited13, `savasana-ritual` from edited14) and `treatment-face-wrap`.
+  ANTAR and MOKSHA RESET are full-width cards with the photo on the left (`.service-card--split`).
+- "The Studio" strip under About: `studio-room`, `studio-eye-mask`, `studio-treatment` (Mona's picks 8, 5, 3).
+- Journal: newest post is the studio video `images/journal/studio-session.mp4` (540x960, 3.6 MB). Video posters use
+  `data-poster` and load only near the journal (kept mobile Lighthouse at 96).
+- The old portrait `images/mona.jpeg/.webp/-640.webp` is no longer used and can be deleted.
+
 ## Still open with Mona
 1. Fresha's combo note "Buccal is £20 as an add-on if selected as a combo" (copied to the site as on Fresha):
    Moksha or Savasana £75 + £20 = £95, but the combo is £90.

@@ -32,6 +32,7 @@
       "services.packages": "Packages",
 
       'gallery.label': 'Gallery',
+      'studio.label': 'The Studio',
       'gallery.title': 'Inside<br /><em>the space</em>',
       'gallery.intro': 'A glimpse into the world of Mukha — where healing, touch and stillness come together.',
       'gallery.cta': 'View Full Gallery',
@@ -293,6 +294,7 @@
       "services.packages": "Formules",
 
       'gallery.label': 'Galerie',
+      'studio.label': 'Le studio',
       'gallery.title': 'Dans<br /><em>l\'espace</em>',
       'gallery.intro': "Un aperçu de l'univers Mukha — où guérison, toucher et sérénité se rencontrent.",
       'gallery.cta': 'Voir la galerie complète',
@@ -554,6 +556,7 @@
       "services.packages": "Mga Pakete",
 
       'gallery.label': 'Galeriya',
+      'studio.label': 'Ang Studio',
       'gallery.title': 'Sa loob<br /><em>ng espasyo</em>',
       'gallery.intro': 'Isang sulyap sa mundo ng Mukha — kung saan nagtatagpo ang pagpapagaling, haplos at katahimikan.',
       'gallery.cta': 'Tingnan ang Buong Galeriya',

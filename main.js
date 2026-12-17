@@ -146,6 +146,10 @@ document.querySelectorAll('.service-alt[href="#contact"]').forEach(a => a.addEve
   document.querySelectorAll('.btn-details').forEach(btn => btn.addEventListener('click', () => {
     const card = btn.closest('.service-card');
     opener = btn;
+    const photo = card.querySelector('.service-photo');
+    const pic = photo ? photo.cloneNode() : null;
+    if (pic) { pic.className = ''; pic.loading = 'eager'; pic.sizes = '(max-width: 600px) 100vw, 560px'; }
+    $('sd-photo').replaceChildren(...(pic ? [pic] : []));
     $('sd-type').textContent = card.querySelector('.service-type')?.textContent || '';
     $('sd-title').innerHTML = card.querySelector('h3').innerHTML;
     $('sd-subtitle').textContent = card.querySelector('.service-subtitle')?.textContent || '';
@@ -340,6 +344,16 @@ if (carouselTrack && carouselPrev && carouselNext) {
     const video = mediaEl.querySelector('video');
     if (video) { video.pause(); video.src = ''; }
   }
+
+  // Video covers fetch their poster only when the journal comes near, so they don't slow the first screen
+  const posters = [...document.querySelectorAll('video[data-poster]')];
+  const showPoster = v => { v.poster = v.dataset.poster; v.removeAttribute('data-poster'); };
+  if ('IntersectionObserver' in window) {
+    const po = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { showPoster(e.target); po.unobserve(e.target); }
+    }), { rootMargin: '600px 0px' });
+    posters.forEach(v => po.observe(v));
+  } else posters.forEach(showPoster);
 
   document.querySelectorAll('.journal-cover').forEach(cover => {
     cover.addEventListener('click', () => openModal(cover));
