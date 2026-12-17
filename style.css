@@ -32,9 +32,16 @@
   --wave-line:    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='6' viewBox='0 0 32 6'%3E%3Cpath d='M0 3 Q8 0 16 3 T32 3' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E");
   --wave-edge:    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0,35 C360,70 1080,0 1440,35 L1440,70 L0,70 Z'/%3E%3C/svg%3E");
   --wave-edge-2:  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0,55 C360,0 1080,70 1440,20 L1440,70 L0,70 Z'/%3E%3C/svg%3E");
-  --wall-1: #5C4738;
-  --wall-2: #4C3B2E;
-  --wall-3: #2E241D;
+  /* hero wall: the amber and terracotta of Mona's lamp-lit studio */
+  --wall-1: #B8622F;
+  --wall-2: #7C381D;
+  --wall-3: #2C120A;
+  --glow: rgba(255, 168, 86, 0.5);
+  --glow-rose: rgba(176, 52, 44, 0.28);
+  --hero-ink: #FBEFE2;
+  --hero-ink-soft: #F2DCC6;
+  --hero-amber: #F2B274;
+  --hero-peach: #F7CDA4;
   --wall-light: #F2C98A;
   --wall-shadow: rgba(15, 9, 5, 0.5);
   --wall-leaf: #4F6B46;
@@ -454,6 +461,20 @@ body.lang-non-en .price-val::before {
 .hero-scene picture, .hero-scene img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-scene img { object-fit: cover; object-position: 50% 50%; }
 .hs-frond { display: none; }
+/* a warm lamp glow low on the right, a blush of rose on the left; the lamp
+   slowly brightens and dims (opacity only, so it costs nothing) */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 42% 48% at 86% 84%, var(--glow) 0%, rgba(255, 168, 86, 0.18) 45%, transparent 72%),
+    radial-gradient(ellipse 38% 46% at 6% 38%, var(--glow-rose) 0%, transparent 70%);
+  animation: lamp 7s ease-in-out infinite alternate;
+}
+@keyframes lamp { from { opacity: 0.7; } to { opacity: 1; } }
 /* Desktops: the shadows sway from their stems. Each is its own image layer
    and only its transform changes, so the graphics chip does the work. */
 @media (min-width: 901px) and (hover: hover) {
@@ -465,12 +486,23 @@ body.lang-non-en .price-val::before {
 @keyframes sway { from { transform: rotate(-1.6deg); } to { transform: rotate(1.9deg); } }
 
 .hero-inner { position: relative; z-index: 2; max-width: 760px; }
+/* a soft shade behind the words keeps them easy to read over the glow */
+.hero-inner::before {
+  content: '';
+  position: absolute;
+  inset: -30% -24% -16%;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(closest-side, rgba(42, 13, 6, 0.58), rgba(42, 13, 6, 0.4) 62%, transparent);
+}
 .hero-eyebrow {
   font-family: var(--font-sans);
   font-size: 11px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--sage-deep);
+  color: #FFE3C6;
+  font-weight: 500;
+  text-shadow: 0 1px 12px rgba(42, 13, 6, 0.6);
   margin-bottom: 1.5rem;
 }
 .hero-headline {
@@ -478,20 +510,27 @@ body.lang-non-en .price-val::before {
   font-size: clamp(2.8rem, 6.4vw, 5.4rem);
   font-weight: 300;
   line-height: 1.08;
-  color: var(--bark);
+  color: var(--hero-ink);
   margin-bottom: 1.5rem;
   text-wrap: balance;
+  text-shadow: 0 2px 30px rgba(44, 14, 6, 0.35);
 }
-.hero-headline em { font-style: italic; color: var(--bark-mid); }
+.hero-headline em { font-style: italic; color: var(--hero-peach); }
 .hero-sub {
   font-size: 1.12rem;
-  color: var(--bark-mid);
+  color: var(--hero-ink-soft);
+  text-shadow: 0 1px 18px rgba(44, 14, 6, 0.45);
   max-width: 480px;
   margin: 0 auto 2.5rem;
   line-height: 1.8;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: center; }
-.hero .btn-ghost { color: var(--bark); }
+.hero .btn-ghost { color: var(--hero-ink); border-bottom-color: var(--hero-amber); }
+.hero .btn-primary { background: var(--hero-amber); color: #3A170C; }
+@media (hover: hover) {
+  .hero .btn-primary:hover { background: var(--hero-peach); }
+  .hero .btn-ghost:hover { color: var(--hero-peach); border-bottom-color: var(--hero-peach); }
+}
 
 /* Three plain facts at the top of the treatments */
 .trust-row {
@@ -525,10 +564,13 @@ body.lang-non-en .price-val::before {
 .hero-wave-front { fill: var(--sage); }
 
 @media (prefers-reduced-motion: reduce) {
-  .hs-frond { animation: none; }
+  .hs-frond, .hero::before { animation: none; }
 }
 @media (max-width: 600px) {
   .hero { padding: 7rem 1.25rem 6rem; }
+  /* phones: frame the picture so the words sit on the wall, with the window light off to the right */
+  .hero-scene img { object-position: 24% 50%; }
+  .hero-inner::before { inset: -24% -10% -14%; }
 }
 
 /* A faint leaf shadow drifting across calmer sections */
