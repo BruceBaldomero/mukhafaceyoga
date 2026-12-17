@@ -112,9 +112,11 @@ and the markup can be restored from commit 0e04de3.
 Bruce found the brown hero bland; it now uses the amber/terracotta of Mona's "A new chapter" email photo:
 `--wall-*`, `--glow`, `--glow-rose`, `--hero-*` in style.css. The old leaf shadows (jagged, layered) were redrawn as
 smooth arching fronds, each one soft shape with one blur and group opacity, so no lines or colour bands; they sway on
-desktop and the window light drifts slowly. A lamp glow breathes (opacity only); a soft shade
+desktop. A lamp glow breathes on desktop only (opacity only; phones keep it still, like the fronds). A soft shade
 behind the hero text keeps it readable. Phones show `images/hero-still.webp`, rendered from the desktop layers
 (re-render it if the wall colours or hero-light.svg change). Eyebrow, headline accent and buttons in the hero are warm amber/peach.
+Performance (17 Dec 2026): Lighthouse mobile 96 / desktop 100, a11y/BP/SEO 100; phones run no hero animation.
+Don't add more full-screen animated layers to the hero: each one costs every frame on desktop.
 
 ## Still open with Mona
 1. Fresha's combo note "Buccal is £20 as an add-on if selected as a combo" (copied to the site as on Fresha):

@@ -470,15 +470,13 @@ body.lang-non-en .price-val::before {
   background:
     radial-gradient(ellipse 42% 48% at 86% 84%, var(--glow) 0%, rgba(255, 168, 86, 0.18) 45%, transparent 72%),
     radial-gradient(ellipse 38% 46% at 6% 38%, var(--glow-rose) 0%, transparent 70%);
-  animation: lamp 7s ease-in-out infinite alternate;
 }
 @keyframes lamp { from { opacity: 0.7; } to { opacity: 1; } }
-/* Desktops: the window light drifts a little, as if the sun were moving.
-   Transform only, so the graphics chip does the work. */
+/* Desktops: the lamp breathes. Opacity only, so the graphics chip does the work. */
 @media (min-width: 901px) and (hover: hover) {
-  .hs-base { will-change: transform; animation: drift 26s ease-in-out infinite alternate; }
+  /* phones keep a still glow, to save battery */
+  .hero::before { will-change: opacity; animation: lamp 7s ease-in-out infinite alternate; }
 }
-@keyframes drift { from { transform: translate(0, 0) scale(1.02); } to { transform: translate(-1.6%, 1%) scale(1.05); } }
 /* Palm shadows: one soft shape each, swaying from their stems (desktops only) */
 .hs-frond { display: none; }
 @media (min-width: 901px) and (hover: hover) {
@@ -567,7 +565,7 @@ body.lang-non-en .price-val::before {
 .hero-wave-front { fill: var(--sage); }
 
 @media (prefers-reduced-motion: reduce) {
-  .hs-base, .hs-frond, .hero::before { animation: none; }
+  .hs-frond, .hero::before { animation: none; }
 }
 @media (max-width: 600px) {
   .hero { padding: 7rem 1.25rem 6rem; }
