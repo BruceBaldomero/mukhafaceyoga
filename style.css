@@ -479,6 +479,14 @@ body.lang-non-en .price-val::before {
   .hs-base { will-change: transform; animation: drift 26s ease-in-out infinite alternate; }
 }
 @keyframes drift { from { transform: translate(0, 0) scale(1.02); } to { transform: translate(-1.6%, 1%) scale(1.05); } }
+/* Palm shadows: one soft shape each, swaying from their stems (desktops only) */
+.hs-frond { display: none; }
+@media (min-width: 901px) and (hover: hover) {
+  .hs-frond { display: block; will-change: transform; animation: sway 9s ease-in-out infinite alternate; }
+  .hs-frond--a { transform-origin: 95% 115%; }
+  .hs-frond--b { transform-origin: 106% 86%; animation-duration: 11s; animation-delay: -3s; }
+  .hs-frond--c { transform-origin: 2.5% 118%; animation-duration: 8s; animation-delay: -5s; }
+}
 
 .hero-inner { position: relative; z-index: 2; max-width: 760px; }
 /* a soft shade behind the words keeps them easy to read over the glow */
@@ -559,7 +567,7 @@ body.lang-non-en .price-val::before {
 .hero-wave-front { fill: var(--sage); }
 
 @media (prefers-reduced-motion: reduce) {
-  .hs-base, .hero::before { animation: none; }
+  .hs-base, .hs-frond, .hero::before { animation: none; }
 }
 @media (max-width: 600px) {
   .hero { padding: 7rem 1.25rem 6rem; }
