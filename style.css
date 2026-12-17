@@ -442,9 +442,8 @@ body.lang-non-en .price-val::before {
 }
 
 /* ── HERO ────────────────────────────────────────────────── */
-/* Sunlight falls through a window onto a warm plaster wall; palm-leaf
-   shadows sway across it. Drawn in SVG, so it is crisp at every size
-   and costs no photo download. */
+/* Lamp-lit terracotta wall with soft window light, drawn in CSS and SVG
+   so it is crisp at every size and costs no photo download. */
 .hero {
   position: relative;
   min-height: 100svh;
@@ -460,7 +459,6 @@ body.lang-non-en .price-val::before {
 .hero-scene { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .hero-scene picture, .hero-scene img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-scene img { object-fit: cover; object-position: 50% 50%; }
-.hs-frond { display: none; }
 /* a warm lamp glow low on the right, a blush of rose on the left; the lamp
    slowly brightens and dims (opacity only, so it costs nothing) */
 .hero::before {
@@ -475,15 +473,12 @@ body.lang-non-en .price-val::before {
   animation: lamp 7s ease-in-out infinite alternate;
 }
 @keyframes lamp { from { opacity: 0.7; } to { opacity: 1; } }
-/* Desktops: the shadows sway from their stems. Each is its own image layer
-   and only its transform changes, so the graphics chip does the work. */
+/* Desktops: the window light drifts a little, as if the sun were moving.
+   Transform only, so the graphics chip does the work. */
 @media (min-width: 901px) and (hover: hover) {
-  .hs-frond { display: block; will-change: transform; animation: sway 8s ease-in-out infinite alternate; }
-  .hs-frond--a { transform-origin: 95% 115%; }
-  .hs-frond--b { transform-origin: 106% 86%; animation-duration: 9.5s; animation-delay: -3s; }
-  .hs-frond--c { transform-origin: 2.5% 118%; animation-duration: 7.5s; animation-delay: -5s; }
+  .hs-base { will-change: transform; animation: drift 26s ease-in-out infinite alternate; }
 }
-@keyframes sway { from { transform: rotate(-1.6deg); } to { transform: rotate(1.9deg); } }
+@keyframes drift { from { transform: translate(0, 0) scale(1.02); } to { transform: translate(-1.6%, 1%) scale(1.05); } }
 
 .hero-inner { position: relative; z-index: 2; max-width: 760px; }
 /* a soft shade behind the words keeps them easy to read over the glow */
@@ -564,7 +559,7 @@ body.lang-non-en .price-val::before {
 .hero-wave-front { fill: var(--sage); }
 
 @media (prefers-reduced-motion: reduce) {
-  .hs-frond, .hero::before { animation: none; }
+  .hs-base, .hero::before { animation: none; }
 }
 @media (max-width: 600px) {
   .hero { padding: 7rem 1.25rem 6rem; }
@@ -590,6 +585,7 @@ body.lang-non-en .price-val::before {
   .leaf-shade { will-change: transform; animation: sway 10s ease-in-out infinite alternate; }
   .contact .leaf-shade { animation-name: sway-mirror; }
 }
+@keyframes sway { from { transform: rotate(-1.6deg); } to { transform: rotate(1.9deg); } }
 @keyframes sway-mirror { from { transform: scaleX(-1) rotate(-2deg); } to { transform: scaleX(-1) rotate(2.4deg); } }
 @media (prefers-reduced-motion: reduce) { .leaf-shade { animation: none; } }
 .about, .contact { position: relative; overflow: hidden; }

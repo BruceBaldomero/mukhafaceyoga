@@ -110,9 +110,10 @@ and the markup can be restored from commit 0e04de3.
 
 ## Hero colours (17 Dec 2026)
 Bruce found the brown hero bland; it now uses the amber/terracotta of Mona's "A new chapter" email photo:
-`--wall-*`, `--glow`, `--glow-rose`, `--hero-*` in style.css. A lamp glow breathes (opacity only); a soft shade
+`--wall-*`, `--glow`, `--glow-rose`, `--hero-*` in style.css. The swaying leaf shadows were removed (Bruce: looked
+childish); the window light drifts slowly on desktop. A lamp glow breathes (opacity only); a soft shade
 behind the hero text keeps it readable. Phones show `images/hero-still.webp`, rendered from the desktop layers
-(re-render it if the wall colours or SVGs change). Eyebrow, headline accent and buttons in the hero are warm amber/peach.
+(re-render it if the wall colours or hero-light.svg change). Eyebrow, headline accent and buttons in the hero are warm amber/peach.
 
 ## Still open with Mona
 1. Fresha's combo note "Buccal is £20 as an add-on if selected as a combo" (copied to the site as on Fresha):
