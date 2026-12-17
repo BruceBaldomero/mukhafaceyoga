@@ -97,7 +97,10 @@ Fresha booking menu: https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101
 Mona emailed clients "A new chapter": from 1 Feb the menu is Myofascial & Buccal (1 hr 45, £110, Best Seller),
 Myofascial Facial Therapy without Buccal (1 hr 15, £85), Mukha Ritual Membership (£95 per visit, fortnightly/monthly,
 join on Fresha or by messaging her) and Mukha Reset Package (4 sessions in 8 weeks, £360). Savasana and standalone
-Buccal are gone. Post-Op Recovery and the weekend premium stay for now. Name stays "Mukha Face Yoga".
+Buccal are gone. The 10% weekend premium stays. Name stays "Mukha Face Yoga".
+Membership = the 1 hr 45 Myofascial & Buccal at £95; clients book and pay the deposit for the next visit before leaving.
+Post-Op Recovery was archived (Mona, 17 Dec 2026): removed from services, finder and form now; its i18n keys are kept
+and the markup can be restored from commit 0e04de3.
 - Both menus are in index.html. `data-svc="now|new"` (services) and `data-menu="now|new"` (finder, booking steps,
   form options, notice) switch automatically: a script in <head> adds `html.menu-new` from 1 Feb 2027 (visitor's clock).
   `?menu=new` previews it. Before then a notice + switch at the top of Services shows the new menu.

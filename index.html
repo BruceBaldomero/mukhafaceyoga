@@ -444,6 +444,7 @@
           <div class="service-card service-card--package">
             <div class="service-type" data-i18n="service.member.type">Membership · Fortnightly or monthly</div>
             <h3>MUKHA RITUAL <span class="nowrap">MEMBERSHIP</span></h3>
+            <p class="service-subtitle" data-i18n="service.member.sub">Myofascial &amp; Buccal · 1 hr 45 min</p>
             <div class="service-price service-price--package"><span data-i18n="service.member.per">Per visit</span> &nbsp;·&nbsp; <span class="price-val">95</span></div>
             <p class="service-lead" data-i18n="service.member.lead">For clients who visit fortnightly or monthly and wish to make facial wellness a regular part of their routine.</p>
             <div class="service-more" hidden>
@@ -453,7 +454,7 @@
               <p class="sd-subhead" data-i18n="service.member.terms">Terms</p>
               <ul class="terms-list">
                 <li data-i18n="service.member.t1">A minimum three-month commitment is required.</li>
-                <li data-i18n="service.member.t2">Book your next appointment before leaving the studio to secure your preferred date.</li>
+                <li data-i18n="service.member.t2">Book your next appointment and pay the deposit before leaving the studio, to secure your preferred date.</li>
                 <li data-i18n="service.member.t3">Membership may be cancelled with at least 30 days' written notice.</li>
                 <li data-i18n="service.member.t4">One agreed pause is allowed per 3-month period, with advance notice (e.g. holidays or illness).</li>
               </ul>
@@ -496,33 +497,7 @@
       </div>
       <!-- /NEW MENU -->
 
-      <!-- Recovery Care -->
-      <div class="services-category">
-        <p class="services-category-label" data-i18n="services.recovery">Recovery Care</p>
-        <div class="services-grid services-grid--single">
-
-          <div class="service-card service-card--package">
-            <div class="service-type" data-i18n="service.postop.type">Package · 4 Home Visits</div>
-            <h3>POST-OP RECOVERY</h3>
-            <p class="service-subtitle" data-i18n="service.postop.subtitle">A Softer Side of Recovery</p>
-            <div class="service-price service-price--package">4 x 70 min &nbsp;·&nbsp; <span class="service-price-saving" data-i18n="service.postop.price">Price on enquiry</span></div>
-            <div class="service-more" hidden>
-              <p data-i18n="service.postop.desc">Personalised facial therapy to support your recovery following cosmetic surgery, delivered in the comfort of your home. Drawing on Mona's background as a registered nurse in maxillofacial surgery, tailored lymphatic techniques support fluid movement, help manage post-op swelling and promote comfort during recovery.</p>
-            </div>
-            <ul class="service-benefits">
-              <li data-i18n="service.postop.b1">4 sessions over 4 weeks</li>
-              <li data-i18n="service.postop.b2">70 minutes per session</li>
-              <li data-i18n="service.postop.b3">Gentle, personalised manual lymphatic techniques</li>
-              <li data-i18n="service.postop.b4">Convenient home visits</li>
-            </ul>
-            <div class="service-actions">
-              <button type="button" class="btn-details" data-i18n="service.details">View details</button>
-              <a href="mailto:mukha.faceyoga@gmail.com?subject=Post-Op%20Recovery%20Package" class="btn-service" data-i18n="service.enquire">Email to Enquire →</a>
-            </div>
-          </div>
-
-        </div>
-      </div>
+      <!-- Post-Op Recovery archived Dec 2026 (Mona). Restore from commit 0e04de3 if it returns. -->
 
       <p class="services-footnote" data-i18n="services.weekend">A 10% premium applies to weekend appointments.</p>
 
@@ -561,7 +536,6 @@
           <button class="chip" type="button" role="radio" aria-checked="false" data-pick="tension" data-i18n="finder.tension">Face, neck &amp; shoulders</button>
           <button class="chip" type="button" role="radio" aria-checked="false" data-pick="stress" data-i18n="finder.stress">Stress &amp; poor sleep</button>
           <button class="chip" type="button" role="radio" aria-checked="false" data-pick="puffy" data-i18n="finder.puffy">Puffiness</button>
-          <button class="chip" type="button" role="radio" aria-checked="false" data-pick="surgery" data-i18n="finder.surgery">After cosmetic surgery</button>
         </div>
       </div>
       <div class="finder-answer" aria-live="polite">
@@ -612,12 +586,6 @@
           <p class="finder-why" data-i18n="finder.puffy.why">Supports lymphatic drainage and circulation, for a natural lift and less puffiness.</p>
           <p class="finder-meta">1 hr 15 min · <span class="price-val">85</span></p>
           <a class="btn-service" href="https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101-ewell-road-pzogzeob?pId=2886400" target="_blank" rel="noopener" data-i18n="service.book">Book Now →</a>
-        </div>
-        <div class="finder-result" data-result="surgery">
-          <p class="finder-name">POST-OP RECOVERY</p>
-          <p class="finder-why" data-i18n="finder.surgery.why">Four gentle lymphatic sessions at home over four weeks, drawing on Mona's nursing background in maxillofacial surgery.</p>
-          <p class="finder-meta">4 x 70 min · <span data-i18n="service.postop.price">Price on enquiry</span></p>
-          <a class="btn-service" href="mailto:mukha.faceyoga@gmail.com?subject=Post-Op%20Recovery%20Package" data-i18n="service.enquire">Email to Enquire →</a>
         </div>
         <p class="finder-small" data-i18n="finder.small">Mona reads every health form before confirming, and will always suggest what suits you best.</p>
       </div>
@@ -1182,9 +1150,6 @@
               <optgroup label="Regular care" data-menu="new">
                 <option>Mukha Ritual Membership — fortnightly or monthly (95 per visit)</option>
                 <option>Mukha Reset Package — 4 sessions within 8 weeks (360)</option>
-              </optgroup>
-              <optgroup label="Recovery Care">
-                <option>POST-OP RECOVERY — 4 Session Home Visit Package (4 x 70 min)</option>
               </optgroup>
               <option>Not sure yet — help me choose</option>
             </select>
