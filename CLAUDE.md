@@ -124,8 +124,8 @@ Don't add more full-screen animated layers to the hero: each one costs every fra
 - New menu copy now follows her "Updated price list/menu Feb '27 launch" email (18 Dec):
   Myofascial & Buccal includes a botanical face mask and cryotherapy with ice globes; sebum extraction is an
   optional £10 upgrade (+10 min), and the scarf-supported cervical neck stretch is mentioned. Membership: sebum
-  extraction +£5 (+10 min); term 2 is "book your next appointment before leaving" (her email no longer mentions the
-  deposit). Without Buccal: "only includes cryotherapy". `service.extra.sebum` is no longer used.
+  extraction +£5 (+10 min); term 2 says to book the next appointment and pay the deposit before leaving (Mona, 18 Dec:
+  "very important"; also shown on the card front). Without Buccal: "only includes cryotherapy". `service.extra.sebum` is no longer used.
 - Gallery: three new before & afters at the top (`ba10`-`ba12`).
 
 ## January booking notice + rotating before & afters (18 Dec 2026)
