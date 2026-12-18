@@ -104,6 +104,50 @@ if (!reduceMotion) {
   });
 }
 
+// Before & after on the home page: every few seconds one photo crossfades to the next in its set
+// (square or tall), never showing the same photo twice at once. Runs only while the section is on
+// screen and the tab is visible; still for anyone who prefers reduced motion. Next photo is
+// fetched and decoded just before it fades in.
+(function () {
+  const ba = document.querySelector('.ba[data-rotate]');
+  const tpl = document.getElementById('ba-pool');
+  if (!ba || !tpl || reduceMotion || !('IntersectionObserver' in window)) return;
+  const pools = {};
+  tpl.content.querySelectorAll('img').forEach(i => (pools[i.dataset.pool] ||= []).push({ src: i.getAttribute('src'), alt: i.alt }));
+  const slots = [...ba.querySelectorAll('figure[data-pool]')];
+  const current = f => f.querySelector('img:last-of-type');
+  let turn = 0, timer = null, busy = false, onScreen = false;
+
+  async function next() {
+    if (busy) return;
+    busy = true;
+    const fig = slots[turn++ % slots.length];
+    const pool = pools[fig.dataset.pool] || [];
+    const cur = current(fig);
+    const taken = slots.map(f => current(f).getAttribute('src'));
+    const at = pool.findIndex(p => p.src === cur.getAttribute('src'));
+    let pick = null;
+    for (let k = 1; k < pool.length && !pick; k++) {
+      const c = pool[(at + k) % pool.length];
+      if (!taken.includes(c.src)) pick = c;
+    }
+    if (!pick) { busy = false; return; }
+    const img = new Image(cur.width, cur.height);
+    img.setAttribute('width', cur.getAttribute('width'));
+    img.setAttribute('height', cur.getAttribute('height'));
+    img.src = pick.src; img.alt = pick.alt; img.className = 'ba-in';
+    try { await img.decode(); } catch (e) { busy = false; return; }
+    fig.appendChild(img);
+    img.getBoundingClientRect();           // start from the hidden state
+    img.classList.add('ba-in--on');
+    setTimeout(() => { cur.remove(); img.className = ''; busy = false; }, 2300);
+  }
+  const start = () => { if (!timer && onScreen && !document.hidden) timer = setInterval(next, 4500); };
+  const stop = () => { clearInterval(timer); timer = null; };
+  new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; onScreen ? start() : stop(); }, { threshold: 0.25 }).observe(ba);
+  document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
+})();
+
 // New treatment menu from 1 February 2027 (html.menu-new is set in <head>).
 // Until then the services section has a switch to preview the new menu.
 (function () {

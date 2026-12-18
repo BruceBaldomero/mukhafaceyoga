@@ -195,6 +195,8 @@
           <a href="#services" class="btn-primary" data-i18n="hero.cta.explore">Explore Services</a>
           <a href="#about" class="btn-ghost" data-i18n="hero.cta.meet">Meet your practitioner</a>
         </div>
+        <!-- Until 1 Feb (Mona, 18 Dec): why Fresha only shows January dates -->
+        <p class="hero-note" data-menu="now" data-i18n="hero.note">New treatment menu from 1 February. For now, January is the only month available to book.</p>
       </div>
       <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <path class="hero-wave-back" d="M0,62 C240,22 520,104 820,70 C1080,40 1260,58 1440,40 L1440,120 L0,120 Z" />
@@ -218,7 +220,10 @@
 
       <!-- Until 1 Feb: a note that the menu is changing, and a way to see the new one -->
       <div class="menu-notice" data-menu="now">
-        <p class="menu-notice-text" data-i18n="menu.notice">A new treatment menu begins on 1 February.</p>
+        <div>
+          <p class="menu-notice-text" data-i18n="menu.notice">A new treatment menu begins on 1 February.</p>
+          <p class="menu-notice-sub" data-i18n="menu.january">For now, January is the only month available to book.</p>
+        </div>
         <div class="menu-switch" role="group" aria-label="Treatment menu" hidden>
           <button type="button" class="menu-switch-btn" data-view="now" aria-pressed="true" data-i18n="menu.now">Current menu</button>
           <button type="button" class="menu-switch-btn" data-view="new" aria-pressed="false" data-i18n="menu.new">From 1 February</button>
@@ -587,18 +592,30 @@
   <!-- GALLERY PREVIEW -->
   <section class="gallery-preview section" id="gallery">
     <div class="container">
-      <div class="ba">
-        <figure class="ba-photo ba-1"><picture><source srcset="images/ba1.webp" type="image/webp" /><img src="images/ba1.jpeg" alt="Client before and after myofascial and buccal release" width="1152" height="2048" loading="lazy" /></picture></figure>
-        <figure class="ba-photo ba-2"><picture><source srcset="images/ba5.webp" type="image/webp" /><img src="images/ba5.jpeg" alt="Client before and after treatment, side by side" width="1200" height="800" loading="lazy" /></picture></figure>
-        <figure class="ba-photo ba-3"><picture><source srcset="images/ba9.webp" type="image/webp" /><img src="images/ba9.jpeg" alt="Client before and after facial therapy" width="1000" height="1000" loading="lazy" /></picture></figure>
+      <!-- Before & after: the square and tall photos take turns to crossfade to the next in their set (main.js).
+           Add a photo by putting a cropped copy in images/ba-home/ (700x700 square or 700x1011 tall) and listing it below. -->
+      <div class="ba" data-rotate>
+        <figure class="ba-photo ba-1" data-pool="tall"><img src="images/ba-home/ba1.webp" alt="Client before and after myofascial and buccal release" width="700" height="1011" loading="lazy" decoding="async" /></figure>
+        <figure class="ba-photo ba-2"><img src="images/ba-home/ba5.webp" alt="Client before and after treatment, side by side" width="900" height="600" loading="lazy" decoding="async" /></figure>
+        <figure class="ba-photo ba-3" data-pool="sq"><img src="images/ba-home/ba10.webp" alt="Client before and after her second session, front and side view" width="700" height="700" loading="lazy" decoding="async" /></figure>
         <div class="ba-center section-header">
           <p class="section-label" data-i18n="gallery.label">Gallery</p>
           <h2 class="section-title" data-i18n="ba.title">Before <em>&amp; after</em></h2>
-          <p class="section-intro" data-i18n="ba.intro">Real clients, photographed in the studio before and after one session. Results vary from person to person.</p>
+          <p class="section-intro" data-i18n="ba.intro">Real clients, photographed in the studio before and after their treatments. Results vary from person to person.</p>
           <a href="gallery.html" class="btn-primary" data-i18n="gallery.cta">View Full Gallery</a>
         </div>
-        <figure class="ba-photo ba-4"><picture><source srcset="images/ba6.webp" type="image/webp" /><img src="images/ba6.jpeg" alt="Client before and after, front and profile" width="1152" height="2048" loading="lazy" /></picture></figure>
-        <figure class="ba-photo ba-5"><picture><source srcset="images/ba3.webp" type="image/webp" /><img src="images/ba3.jpeg" alt="Client before and after her second session" width="1000" height="1000" loading="lazy" /></picture></figure>
+        <figure class="ba-photo ba-4" data-pool="tall"><img src="images/ba-home/ba6.webp" alt="Client before and after, front and profile" width="700" height="1011" loading="lazy" decoding="async" /></figure>
+        <figure class="ba-photo ba-5" data-pool="sq"><img src="images/ba-home/ba12.webp" alt="Client before and after her second session, front and three-quarter view" width="700" height="700" loading="lazy" decoding="async" /></figure>
+        <template id="ba-pool">
+          <img data-pool="tall" src="images/ba-home/ba1.webp" alt="Client before and after myofascial and buccal release" />
+          <img data-pool="tall" src="images/ba-home/ba6.webp" alt="Client before and after, front and profile" />
+          <img data-pool="tall" src="images/ba-home/ba2.webp" alt="Client before and after treatment, close up" />
+          <img data-pool="sq" src="images/ba-home/ba10.webp" alt="Client before and after her second session, front and side view" />
+          <img data-pool="sq" src="images/ba-home/ba12.webp" alt="Client before and after her second session, front and three-quarter view" />
+          <img data-pool="sq" src="images/ba-home/ba11.webp" alt="Client before and after one session, eyes open and closed" />
+          <img data-pool="sq" src="images/ba-home/ba9.webp" alt="Client before and after facial therapy" />
+          <img data-pool="sq" src="images/ba-home/ba3.webp" alt="Client before and after her second session" />
+        </template>
       </div>
     </div>
   </section>

@@ -128,6 +128,15 @@ Don't add more full-screen animated layers to the hero: each one costs every fra
   deposit). Without Buccal: "only includes cryotherapy". `service.extra.sebum` is no longer used.
 - Gallery: three new before & afters at the top (`ba10`-`ba12`).
 
+## January booking notice + rotating before & afters (18 Dec 2026)
+- Mona's "coming soon" video: "For now, January is the only month available to book." Shown as a small line under
+  the hero buttons (`.hero-note`, key `hero.note`) and under the Services notice (`menu.january`). Both are
+  `data-menu="now"`, so they disappear on 1 Feb by themselves; delete them with the other "now" blocks.
+- Home before & after (`.ba[data-rotate]`): the square and tall slots take turns (every 4.5 s) to crossfade to the
+  next photo in their set, listed in `<template id="ba-pool">`. Slot-shaped copies live in `images/ba-home/`
+  (700x700 square, 700x1011 tall, 900x600 wide). Runs only while on screen and the tab is visible; no motion with
+  reduced motion. Intro now says "before and after their treatments" (some are after the 2nd session).
+
 ## Professional photos (17 Dec 2026)
 From Mona's December 2026 shoot, saved as webp in `images/studio/` (600/800/1000 wide; raw files are not in the repo).
 - About: `mona-portrait` (photo 7, Mona's pick).
