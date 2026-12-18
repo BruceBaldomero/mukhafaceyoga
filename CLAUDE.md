@@ -118,6 +118,16 @@ behind the hero text keeps it readable. Phones show `images/hero-still.webp`, re
 Performance (17 Dec 2026): Lighthouse mobile 96 / desktop 100, a11y/BP/SEO 100; phones run no hero animation.
 Don't add more full-screen animated layers to the hero: each one costs every frame on desktop.
 
+## Updates from Mona, 18 Dec 2026
+- ANTAR (Buccal on its own, £40) is off the current menu and the contact form now: Mona removed it from Fresha.
+  The combos (Moksha/Savasana + Antar) and the "+£20 Buccal add-on" notes stay.
+- New menu copy now follows her "Updated price list/menu Feb '27 launch" email (18 Dec):
+  Myofascial & Buccal includes a botanical face mask and cryotherapy with ice globes; sebum extraction is an
+  optional £10 upgrade (+10 min), and the scarf-supported cervical neck stretch is mentioned. Membership: sebum
+  extraction +£5 (+10 min); term 2 is "book your next appointment before leaving" (her email no longer mentions the
+  deposit). Without Buccal: "only includes cryotherapy". `service.extra.sebum` is no longer used.
+- Gallery: three new before & afters at the top (`ba10`-`ba12`).
+
 ## Professional photos (17 Dec 2026)
 From Mona's December 2026 shoot, saved as webp in `images/studio/` (600/800/1000 wide; raw files are not in the repo).
 - About: `mona-portrait` (photo 7, Mona's pick).
