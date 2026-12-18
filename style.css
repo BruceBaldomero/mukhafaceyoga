@@ -526,17 +526,31 @@ body.lang-non-en .price-val::before {
   line-height: 1.8;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: center; }
-/* Until 1 Feb: why only January can be booked */
-.hero-note {
-  max-width: 440px;
-  margin: 2.25rem auto 0;
-  font-size: 0.86rem;
-  letter-spacing: 0.03em;
-  line-height: 1.6;
-  color: var(--hero-ink-soft);
-  text-shadow: 0 1px 14px rgba(44, 14, 6, 0.6);
+/* Until 1 Feb: why only January can be booked (Mona, 18 Dec) */
+.hero-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 100%;
+  margin: 0 auto 2rem;
+  padding: 0.7rem 1.3rem 0.7rem 1rem;
+  border: 1px solid rgba(242, 178, 116, 0.7);
+  border-radius: 16px;
+  background: rgba(36, 11, 5, 0.55);
+  box-shadow: 0 6px 24px rgba(36, 11, 5, 0.25);
+  color: var(--hero-ink);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  text-align: left;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s;
 }
-.hero-note::before { content: '✦'; color: var(--hero-amber); font-size: 0.7em; vertical-align: 2px; margin-right: 0.5rem; }
+.hero-notice strong { display: block; color: var(--hero-amber); font-weight: 500; letter-spacing: 0.02em; }
+.hero-notice .notice-icon { width: 26px; height: 26px; flex-shrink: 0; stroke: var(--hero-amber); }
+@media (hover: hover) {
+  .hero-notice:hover { background: rgba(36, 11, 5, 0.7); border-color: var(--hero-amber); }
+}
+.notice-icon { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .hero .btn-ghost { color: var(--hero-ink); border-bottom-color: var(--hero-amber); }
 .hero .btn-primary { background: var(--hero-amber); color: #3A170C; }
 @media (hover: hover) {
@@ -939,25 +953,43 @@ html:not(.menu-new) .services.show-new [data-svc="now"] { display: none !importa
   text-align: center;
   margin: -0.5rem auto 3rem;
 }
+.menu-notice-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1rem;
+  align-items: center;
+  max-width: 560px;
+  padding: 1.1rem 1.5rem;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  background: var(--gold-light);
+  text-align: left;
+}
+.menu-notice-card .notice-icon { grid-row: span 2; width: 30px; height: 30px; stroke: var(--bark-mid); }
 .menu-notice-text {
   font-family: var(--font-serif);
-  font-size: 1.3rem;
-  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.25;
   color: var(--bark);
 }
-.menu-notice-text::before {
-  content: '✦';
-  font-style: normal;
-  font-size: 0.6em;
-  color: var(--gold);
-  vertical-align: 3px;
-  margin-right: 0.6rem;
-}
 .menu-notice-sub {
-  font-size: 0.92rem;
-  color: var(--bark-mid);
-  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--bark);
+  margin-top: 0.2rem;
 }
+/* January line in booking step 1 and by the contact Book button */
+.jan-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--pill);
+  background: var(--gold-light);
+  color: var(--bark) !important;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.contact-text .jan-note { margin: 0.5rem 0 0.75rem; }
 .menu-switch {
   display: inline-flex;
   padding: 4px;
@@ -2228,6 +2260,26 @@ html:not(.menu-new) .services.show-new [data-svc="now"] { display: none !importa
   border-radius: var(--pill);
   margin-bottom: 0.5rem;
 }
+.finder-next {
+  justify-self: stretch;
+  margin-top: 0.25rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--cream-dark);
+  font-size: 0.9rem;
+  color: var(--bark-mid);
+  line-height: 1.6;
+}
+.finder-next [data-i18n="finder.next"] {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.finder-ends { display: block; color: var(--bark); font-weight: 500; margin-bottom: 0.15rem; }
+.finder-next-name { color: var(--bark); letter-spacing: 0.06em; }
+.finder-next-name::after { content: ' ·'; }
 .finder-small { font-size: 0.82rem; font-style: italic; color: var(--bark-mid); }
 @media (max-width: 900px) {
   .finder-grid { grid-template-columns: 1fr; gap: 2.5rem; }

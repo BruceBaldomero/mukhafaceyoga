@@ -129,9 +129,15 @@ Don't add more full-screen animated layers to the hero: each one costs every fra
 - Gallery: three new before & afters at the top (`ba10`-`ba12`).
 
 ## January booking notice + rotating before & afters (18 Dec 2026)
-- Mona's "coming soon" video: "For now, January is the only month available to book." Shown as a small line under
-  the hero buttons (`.hero-note`, key `hero.note`) and under the Services notice (`menu.january`). Both are
-  `data-menu="now"`, so they disappear on 1 Feb by themselves; delete them with the other "now" blocks.
+- Mona's "coming soon" video: "For now, January is the only month available to book." Made prominent (Bruce, 18 Dec):
+  a highlighted box at the top of the hero (`.hero-notice`, links to #services, keys `notice.title` + `menu.january`),
+  the Services notice is a gold card (`.menu-notice-card`), and a `.jan-note` pill sits in booking step 1 and under
+  the contact "Book on Fresha" button. All `data-menu="now"`, so they disappear on 1 Feb by themselves; delete them
+  with the other "now" blocks.
+- Treatment guide (finder): each current-menu answer also says what to book from 1 Feb (`.finder-next`, key
+  `finder.next`; Savasana's adds `finder.ends`). Jaw/stress -> Myofascial & Buccal 110; tension/puffy -> Myofascial 85.
+- Deposit text now says £30 in English (steps.3.p, contact.policies, policies.html); it was a bare "30" before.
+  Bare figures are only for the `.price-val` price tags and form options.
 - Home before & after (`.ba[data-rotate]`): the square and tall slots take turns (every 4.5 s) to crossfade to the
   next photo in their set, listed in `<template id="ba-pool">`. Slot-shaped copies live in `images/ba-home/`
   (700x700 square, 700x1011 tall, 900x600 wide). Runs only while on screen and the tab is visible; no motion with
