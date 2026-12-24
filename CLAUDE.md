@@ -128,6 +128,20 @@ Don't add more full-screen animated layers to the hero: each one costs every fra
   "very important"; also shown on the card front). Without Buccal: "only includes cryotherapy". `service.extra.sebum` is no longer used.
 - Gallery: three new before & afters at the top (`ba10`-`ba12`).
 
+## Final Feb menu from Mona's "FINAL FINAL FINAL DRAFT!" email (24 Dec 2026)
+This replaces the 17/18 Dec new-menu details above where they differ. Prices/names/copy are from her email:
+- **The Deep Reset** (was Myofascial & Buccal): 1 hr 30 min, £110, badge "Best Results". Includes scarf-supported
+  cervical neck stretch, double cleanse with Black Seed Cleanser, soothing face mask with cooling ice globes, UpCircle
+  Peptide Serum, lip care and UpCircle Eye Cream. Allow 10 extra minutes (5 before, 5 after). Sebum extraction upgrade
+  £20, +15 min. The old "previously 90 min at £90, extended by 15 min" copy is gone.
+- **The Gentle Reset** (was Myofascial Facial Therapy, without buccal): 1 hr 15 min (75 mins), £85. Copy unchanged.
+- **Mukha Ritual Membership**: £95 per visit, The Deep Reset · 1 hr 30 min; sebum extraction add-on £20; terms unchanged
+  (deposit before leaving). Her email header says weekly/fortnightly/monthly but the rest says fortnightly/monthly:
+  site keeps fortnightly/monthly until she confirms.
+- **The Wellbeing Series Package** (was Mukha Reset Package): 4 Deep Resets within 8 weeks, £370, £70 saving.
+- Finder, booking step card and form options use the new names. Photos unchanged (her email uses the same ones,
+  except the package shows the studio-room shot, which is already in "The Studio" strip).
+
 ## January booking notice + rotating before & afters (18 Dec 2026)
 - Mona's "coming soon" video: "For now, January is the only month available to book." Made prominent (Bruce, 18 Dec):
   a highlighted box at the top of the hero (`.hero-notice`, links to #services, keys `notice.title` + `menu.january`),

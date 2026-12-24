@@ -816,6 +816,8 @@ body.lang-non-en .price-val::before {
   margin-bottom: 1rem !important;
 }
 .service-card--featured .service-note { color: rgba(247,243,238,0.6) !important; }
+/* "Your treatment also includes:" above The Deep Reset's list (Mona, 24 Dec) */
+.service-incl { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.03em; margin: 0.25rem 0 0.6rem; opacity: 0.85; }
 
 .service-card { text-align: center; align-items: center; }
 .service-price { align-self: center; }
