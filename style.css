@@ -884,6 +884,11 @@ body.lang-non-en .price-val::before {
   margin-bottom: 1rem;
   align-self: center;
 }
+/* Phones: long price tags ("4 sessions within 8 weeks · 370") wrap as a neat centred tag,
+   keeping "8 weeks · 370" together, instead of leaving the price alone on a second line */
+@media (max-width: 480px) {
+  .service-price { display: inline-block; text-align: center; letter-spacing: 0.06em; line-height: 1.7; border-radius: 16px; }
+}
 .service-card--featured .service-price {
   background: rgba(201,169,110,0.25);
   color: var(--gold);

@@ -95,7 +95,7 @@ Fresha booking menu: https://www.fresha.com/en-GB/a/mukha-face-yoga-surbiton-101
 
 ## New menu from 1 February 2027 (built 17 Dec 2026)
 Mona emailed clients "A new chapter": from 1 Feb the menu is Myofascial & Buccal (1 hr 45, £110, Best Seller),
-Myofascial Facial Therapy without Buccal (1 hr 15, £85), Mukha Ritual Membership (£95 per visit, fortnightly/monthly,
+Myofascial Facial Therapy without Buccal (1 hr 15, £85), Mukha Ritual Membership (£95 per visit, weekly/fortnightly/monthly,
 join on Fresha or by messaging her) and Mukha Reset Package (4 sessions in 8 weeks, £360). Savasana and standalone
 Buccal are gone. The 10% weekend premium stays. Name stays "Mukha Face Yoga".
 Membership = the 1 hr 45 Myofascial & Buccal at £95; clients book and pay the deposit for the next visit before leaving.
@@ -136,8 +136,8 @@ This replaces the 17/18 Dec new-menu details above where they differ. Prices/nam
   £20, +15 min. The old "previously 90 min at £90, extended by 15 min" copy is gone.
 - **The Gentle Reset** (was Myofascial Facial Therapy, without buccal): 1 hr 15 min (75 mins), £85. Copy unchanged.
 - **Mukha Ritual Membership**: £95 per visit, The Deep Reset · 1 hr 30 min; sebum extraction add-on £20; terms unchanged
-  (deposit before leaving). Her email header says weekly/fortnightly/monthly but the rest says fortnightly/monthly:
-  site keeps fortnightly/monthly until she confirms.
+  (deposit before leaving). Weekly, fortnightly or monthly: the client chooses
+  (Mona confirmed 24 Dec). Fresha updated to the new names/prices (Mona, 24 Dec).
 - **The Wellbeing Series Package** (was Mukha Reset Package): 4 Deep Resets within 8 weeks, £370, £70 saving.
 - Finder, booking step card and form options use the new names. Photos unchanged (her email uses the same ones,
   except the package shows the studio-room shot, which is already in "The Studio" strip).
