@@ -106,7 +106,7 @@ and the markup can be restored from commit 0e04de3.
   `?menu=new` previews it. Before then a notice + switch at the top of Services shows the new menu.
 - After 1 Feb: delete the "now" blocks, the notice, the head script and the `menu-*` CSS, and old i18n keys.
 - Community Lounge (Instagram channel) card sits under Services for both menus.
-- Membership terms on the site are from her email; she is sending final T&Cs to replace them.
+- Membership terms: her 24 Dec "FINAL" email has the same four terms as the site, so they are final.
 
 ## Hero colours (17 Dec 2026)
 Bruce found the brown hero bland; it now uses the amber/terracotta of Mona's "A new chapter" email photo:
@@ -170,11 +170,27 @@ From Mona's December 2026 shoot, saved as webp in `images/studio/` (600/800/1000
   `data-poster` and load only near the journal (kept mobile Lighthouse at 96).
 - The old portrait `images/mona.jpeg/.webp/-640.webp` is no longer used and can be deleted.
 
+## New year check (1 Jan 2027)
+- Fresha's January menu is now only "January Treatment Edit Myofascial + Buccal combo" (1 hr 30, £90 = the site's
+  Moksha + Antar) and MOKSHA (1 hr 10, £75). SAVASANA, Savasana + Antar and both MOKSHA RESET packages were taken off
+  Fresha, so they were removed from the site's January menu, finder (stress -> MOKSHA, key `finder.stress.why3`),
+  booking step card and form. Restore from commit e6a9e1b if needed. Fresha no longer offers add-ons, so the
+  "+£20 Buccal add-on" notes were removed too. Their i18n keys are left for the Feb cleanup.
+- Fresha packages: only The Wellbeing Series (£370). Memberships: "Mukha Fortnightly/Monthly Ritual" (£95 every month).
+- Reviews: Fresha now 55 (all 5 stars); Google still shown as 15 (could not be checked automatically), total 70.
+- Footer year is now `<span class="footer-year">` and main.js sets it to the current year on every page.
+- sitemap.xml lastmod dates updated. All external links checked (Fresha, Instagram, Maps, Google review, Formspree OK).
+- The 1 Feb switch was tested with a simulated clock (31 Jan 23:59 vs 1 Feb 00:00, Europe/London): works.
+- Fresha differences to raise with Mona: The Gentle Reset is 1 hour on Fresha (website/email say 1 hr 15); the
+  membership on Fresha is called "Fortnightly/Monthly Ritual" (website says weekly, fortnightly or monthly); the January
+  combo description on Fresha still says the membership is "fortnightly or monthly appointments".
+
 ## Still open with Mona
+Items 1-3 below are obsolete: those Fresha items (combo add-on note, gua sha add-on, Moksha Reset with Buccal) are gone.
 1. Fresha's combo note "Buccal is £20 as an add-on if selected as a combo" (copied to the site as on Fresha):
    Moksha or Savasana £75 + £20 = £95, but the combo is £90.
 2. Fresha still lists a "Gua sha tool and video tutorial" add-on (+£30) under Moksha and Savasana; she said she no longer
    does the gua sha ritual. Left off the website; she may want to remove it from Fresha.
 3. Reset "with Buccal massage" says "an additional 20 minutes" of buccal; Antar is 30 minutes elsewhere.
-4. Reviews: 39 on Fresha (all 5 stars) and 15 on Google (all 5 stars). The carousel shows 10 chosen reviews, verbatim:
+4. Reviews: 55 on Fresha (1 Jan 2027, all 5 stars) and 15 on Google (all 5 stars). The carousel shows 10 chosen reviews, verbatim:
    7 from Fresha, 3 Google ones that were already on the site. Google reviews could not be fetched automatically.

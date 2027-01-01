@@ -1,5 +1,8 @@
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// Footer year keeps itself current (the HTML holds the year it was last edited).
+document.querySelectorAll('.footer-year').forEach(el => { el.textContent = new Date().getFullYear(); });
+
 // The phone's back gesture (and Esc) closes an open layer instead of leaving the page.
 // Uses CloseWatcher where the browser has it, and a history entry elsewhere.
 function watchClose(onClose) {
