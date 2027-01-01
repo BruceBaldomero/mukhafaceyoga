@@ -185,6 +185,19 @@ From Mona's December 2026 shoot, saved as webp in `images/studio/` (600/800/1000
   membership on Fresha is called "Fortnightly/Monthly Ritual" (website says weekly, fortnightly or monthly); the January
   combo description on Fresha still says the membership is "fortnightly or monthly appointments".
 
+## Automatic updates (1 Jan 2027)
+`.github/workflows/auto-update.yml` runs `.github/scripts/auto_update.py` every day (05:23 UTC) and after every push to
+main that touches a page. It commits to main as github-actions[bot] (Bruce asked for this), changing ONLY:
+- the Fresha review count and the total (index.html + i18n.js, EN/FR/TL). It only goes up; a lower count or a rating
+  under 5 opens a GitHub issue instead. The Google count (15) is still manual (no API key).
+- sitemap.xml `<lastmod>` (last commit date of each page).
+It never changes treatments, prices or hours: if Fresha's services/prices/hours differ from `.github/fresha-snapshot.json`
+it opens a "[Website bot]" issue (GitHub emails Bruce) and saves the new snapshot. If Fresha can't be read, the run
+fails, and GitHub emails the repo owner. The footer year and the 1 Feb menu switch update themselves in the browser.
+- Because the bot commits to main, before going live: `git fetch origin main && git merge origin/main` into the
+  working branch (it is no longer always a fast-forward).
+- Local test: `NO_PUSH=1 NO_ISSUES=1 python3 .github/scripts/auto_update.py` (changes files, pushes/opens nothing).
+
 ## Still open with Mona
 Items 1-3 below are obsolete: those Fresha items (combo add-on note, gua sha add-on, Moksha Reset with Buccal) are gone.
 1. Fresha's combo note "Buccal is £20 as an add-on if selected as a combo" (copied to the site as on Fresha):
