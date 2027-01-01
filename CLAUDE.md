@@ -181,9 +181,11 @@ From Mona's December 2026 shoot, saved as webp in `images/studio/` (600/800/1000
 - Footer year is now `<span class="footer-year">` and main.js sets it to the current year on every page.
 - sitemap.xml lastmod dates updated. All external links checked (Fresha, Instagram, Maps, Google review, Formspree OK).
 - The 1 Feb switch was tested with a simulated clock (31 Jan 23:59 vs 1 Feb 00:00, Europe/London): works.
-- Fresha differences to raise with Mona: The Gentle Reset is 1 hour on Fresha (website/email say 1 hr 15); the
-  membership on Fresha is called "Fortnightly/Monthly Ritual" (website says weekly, fortnightly or monthly); the January
-  combo description on Fresha still says the membership is "fortnightly or monthly appointments".
+- Mona's answers (1 Jan 2027): The Gentle Reset IS 75 min (the website is right; she is fixing Fresha, which says 1 hour).
+  Membership: the client chooses weekly, fortnightly or monthly (website is right; she will add "weekly" on Fresha).
+  Google review count: she doesn't know; the site keeps 15 until she checks.
+- When she fixes the Gentle Reset on Fresha, the bot will open a "[Website bot] Fresha ... changed" issue
+  (1 hour -> 1h 15min). That one is expected: close it, no website change needed.
 
 ## Automatic updates (1 Jan 2027)
 `.github/workflows/auto-update.yml` runs `.github/scripts/auto_update.py` every day (05:23 UTC) and after every push to
